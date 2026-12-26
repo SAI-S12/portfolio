@@ -67,8 +67,6 @@ const Skills = () => {
             <p>Gen AI development</p>
             <p>AI model integration</p>
             <p>RAG &amp; vector embeddings</p>
-            <p>PDF text extraction</p>
-            <p>BullMQ job queues</p>
             <p>Full stack web development</p>
             <p>Mobile app development</p>
             <p>Data analysis</p>
