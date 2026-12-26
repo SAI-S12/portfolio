@@ -60,15 +60,12 @@ const Main = () => {
           </div>
         </div>
       </div>
-      {/* round photo in a gradient ring, with code badges for the developer look */}
+      {/* round photo in a gradient ring, with a code badge for the developer look */}
       <div className="home-photo a-float">
         <div className="photo-ring">
           <img src={photo} alt="Sai, Gen AI developer" />
         </div>
         <span className="code-badge" aria-hidden="true">&lt;/&gt;</span>
-        <span className="code-chip" aria-hidden="true">
-          <b>const</b> role = <em>&quot;Gen AI Dev&quot;</em>;
-        </span>
       </div>
     </div>
   );

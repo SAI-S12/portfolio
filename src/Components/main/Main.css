@@ -108,9 +108,8 @@ a {
   border: 6px solid var(--surface);
   background-color: var(--surface);
 }
-/* the </> badge and the line of "code" that float on the photo */
-.code-badge,
-.code-chip {
+/* the </> badge that floats on the photo */
+.code-badge {
   position: absolute;
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
   box-shadow: var(--shadow);
@@ -129,32 +128,11 @@ a {
   color: #fff;
   background: var(--gradient);
 }
-.code-chip {
-  bottom: 30px;
-  left: -26px;
-  padding: 10px 16px;
-  border-radius: 12px;
-  font-size: 14px;
-  white-space: nowrap;
-  color: var(--text);
-  background-color: var(--surface);
-  border: 1px solid var(--border);
-  animation-delay: -2s;
-}
-.code-chip b {
-  font-weight: 600;
-  color: var(--accent);
-}
-.code-chip em {
-  font-style: normal;
-  color: var(--accent-2);
-}
 @keyframes code-bob {
   50% { transform: translateY(-6px); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .code-badge,
-  .code-chip { animation: none; }
+  .code-badge { animation: none; }
 }
 
 @media (max-width: 1100px) {
@@ -192,11 +170,5 @@ a {
     font-size: 16px;
     top: 16px;
     right: 0;
-  }
-  .code-chip {
-    font-size: 12px;
-    left: -18px;
-    bottom: 14px;
-    padding: 8px 12px;
   }
 }
