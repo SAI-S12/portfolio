@@ -30,7 +30,7 @@ const Skills = () => {
               <h4>Full Stack Developer <span>· Onesaz</span></h4>
               <p className="exp-team">Company product engineering team</p>
             </div>
-            <span className="exp-date">Aug 2025 – Present</span>
+            <span className="exp-date">December 2025 – Present</span>
           </div>
           <ul>
             <li>Integrated AI models into the back end to generate automated responses for core product features.</li>
