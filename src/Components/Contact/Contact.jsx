@@ -90,7 +90,7 @@ const Contact = () => {
               )
             })}
           </ul>
-          <a className="btn grow c-cv" href={resume} download="resume"><BiDownload /> Download CV</a>
+          <a className="btn grow c-cv" href={resume} download="Sainath_Shivarathri_Resume.pdf"><BiDownload /> Download CV</a>
         </aside>
 
         <div className="c4 a-right" style={{ "--d": "0.15s" }}>

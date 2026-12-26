@@ -38,7 +38,7 @@ const Main = () => {
         </p>
         <div className="home-actions">
           <button className="btn a-up grow" style={{ "--d": "0.45s" }}>
-            <a href={resume} download="resume">
+            <a href={resume} download="Sainath_Shivarathri_Resume.pdf">
               Download cv
             </a>
           </button>
