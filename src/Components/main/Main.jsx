@@ -1,14 +1,13 @@
 import { useEffect, useState } from "react";
 import "./Main.css";
-import logo from "./../../assets/image2-removebg.png";
-import logo1 from "./../../assets/image2.jpg";
+import photo from "./../../assets/sai-about.jpg";
 import resume from "../../assets/sairesume12.pdf";
 import { BsGithub, BsLinkedin, BsYoutube } from "react-icons/bs";
 
 // the big title rotates through these, one every 2.6 seconds
 const roles = ["Gen AI Developer", "Web Developer", "Mobile Developer"];
 
-const Main = ({ isOn }) => {
+const Main = () => {
   const [roleIndex, setRoleIndex] = useState(0);
 
   useEffect(() => {
@@ -61,8 +60,15 @@ const Main = ({ isOn }) => {
           </div>
         </div>
       </div>
+      {/* round photo in a gradient ring, with code badges for the developer look */}
       <div className="home-photo a-float">
-        <img src={isOn ? logo1 : logo} alt="" />
+        <div className="photo-ring">
+          <img src={photo} alt="Sai, Gen AI developer" />
+        </div>
+        <span className="code-badge" aria-hidden="true">&lt;/&gt;</span>
+        <span className="code-chip" aria-hidden="true">
+          <b>const</b> role = <em>&quot;Gen AI Dev&quot;</em>;
+        </span>
       </div>
     </div>
   );

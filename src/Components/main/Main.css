@@ -74,7 +74,7 @@ a {
   border-color: var(--accent);
 }
 
-/* photo in a rounded frame with a glow behind it */
+/* round photo in a gradient ring, with a glow behind it */
 .home-photo {
   position: relative;
   flex-shrink: 0;
@@ -84,21 +84,77 @@ a {
 .home-photo::before {
   content: "";
   position: absolute;
-  inset: -18px;
-  border-radius: 40px;
+  inset: -10px;
+  border-radius: 50%;
   background: var(--gradient);
   filter: blur(40px);
   opacity: 0.45;
 }
-.home-photo img {
+.photo-ring {
   position: relative;
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  border-radius: 32px;
-  border: 1px solid var(--border);
-  background-color: var(--surface);
+  padding: 6px;
+  border-radius: 50%;
+  background: var(--gradient);
   box-shadow: var(--shadow);
+}
+.home-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 6px solid var(--surface);
+  background-color: var(--surface);
+}
+/* the </> badge and the line of "code" that float on the photo */
+.code-badge,
+.code-chip {
+  position: absolute;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  box-shadow: var(--shadow);
+  animation: code-bob 4s ease-in-out infinite;
+}
+.code-badge {
+  top: 34px;
+  right: 6px;
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  border-radius: 16px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+  background: var(--gradient);
+}
+.code-chip {
+  bottom: 30px;
+  left: -26px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  font-size: 14px;
+  white-space: nowrap;
+  color: var(--text);
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  animation-delay: -2s;
+}
+.code-chip b {
+  font-weight: 600;
+  color: var(--accent);
+}
+.code-chip em {
+  font-style: normal;
+  color: var(--accent-2);
+}
+@keyframes code-bob {
+  50% { transform: translateY(-6px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .code-badge,
+  .code-chip { animation: none; }
 }
 
 @media (max-width: 1100px) {
@@ -127,7 +183,20 @@ a {
     justify-content: center;
   }
   .home-photo {
-    width: 220px;
-    height: 220px;
+    width: 240px;
+    height: 240px;
+  }
+  .code-badge {
+    width: 44px;
+    height: 44px;
+    font-size: 16px;
+    top: 16px;
+    right: 0;
+  }
+  .code-chip {
+    font-size: 12px;
+    left: -18px;
+    bottom: 14px;
+    padding: 8px 12px;
   }
 }

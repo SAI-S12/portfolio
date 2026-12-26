@@ -1,15 +1,14 @@
 import React from 'react'
 import "./Skills.css"
-import logo from "../../assets/image2.jpg"
-import logo1 from "../../assets/image2-removebg.png"
+import photo from "../../assets/sai-about.jpg"
 
-const Skills = ({ isOn, setOn }) => {
+const Skills = () => {
   return (
     <div className="page about">
       <h2 className="page-title a-up">About me</h2>
       <div className="about-top">
       <div className="b2 a-left">
-        {isOn ? <img src={logo} alt="" /> : <img src={logo1} />}
+        <img src={photo} alt="Sai" />
       </div>
         <div className="b4 a-right" style={{ "--d": "0.15s" }}>
           <p>Iam sai. iam from nizamabad.i have completed my bachelor of technology in civil engineering. Highly motivated Bachelor of technology graduate seeking to leverage my skills and knowledge to

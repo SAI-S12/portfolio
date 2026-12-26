@@ -1,7 +1,6 @@
 import React from 'react'
 import "./Navbar.css"
-import profil from "./../../assets/image2.jpg"
-import profil1 from "./../../assets/image2-removebg.png"
+import photo from "./../../assets/sai-photo.jpg"
 import { NavLink, useLocation } from 'react-router-dom'
 import { PiSunLight } from 'react-icons/pi'
 import { BiMoon } from 'react-icons/bi'
@@ -16,7 +15,7 @@ const Navbar = ({isOn,setOn}) => {
         {isOn ? <PiSunLight/> : <BiMoon/>}
       </button>
        <div className="avatar a-pop">
-       <img src={isOn?profil1:profil} alt="" />
+       <img src={photo} alt="Sai" />
        </div>
        <div className="links">
         <NavLink to="/"  className="n1 a-left" style={{"--d":"0.2s"}}><h2>profil</h2></NavLink>
