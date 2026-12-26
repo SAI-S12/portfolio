@@ -148,21 +148,39 @@ a {
 @media (max-width: 768px) {
   .home {
     flex-direction: column-reverse;
+    /* keep the photo and the text together at the top, no stretched gap between them
+       (the column is reversed, so the top is flex-end) */
+    justify-content: flex-end;
     text-align: center;
-    gap: 36px;
+    gap: 28px;
+    padding-top: 8px;
+  }
+  .home-hello {
+    font-size: 20px;
   }
   .home-role {
     min-height: 0;
+    font-size: clamp(30px, 8.5vw, 40px);
+    margin: 4px 0 14px;
   }
   .home-intro {
-    font-size: 16px;
+    font-size: 15px;
+    line-height: 1.7;
+    max-width: 440px;
+    margin-left: auto;
+    margin-right: auto;
   }
   .home-actions {
     justify-content: center;
   }
   .home-photo {
-    width: 240px;
-    height: 240px;
+    width: min(230px, 62vw);
+    height: min(230px, 62vw);
+  }
+  .home-photo::before {
+    inset: -4px;
+    filter: blur(30px);
+    opacity: 0.35;
   }
   .code-badge {
     width: 44px;
