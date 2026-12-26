@@ -12,7 +12,7 @@ import { useState } from 'react'
 const App = () => {
   const[isOn,setOn]=useState(true)
   return (
-    <div className='hero'>
+    <div className={`hero ${isOn ? "dark" : "light"}`}>
        <Navbar setOn={setOn} isOn={isOn}/>
        <Routes>
         <Route path='/'  element={<Main setOn={setOn} isOn={isOn} />}/>

@@ -7,7 +7,7 @@ import { LiaLinkedin } from 'react-icons/lia'
 import { DiGithub } from 'react-icons/di'
 import resume from "../../assets/sairesume12.pdf"
 
-const Contact = ({isOn}) => {
+const Contact = () => {
   const [result, setResult] = React.useState("");
 
   const onSubmit = async (event) => {
@@ -34,25 +34,25 @@ const Contact = ({isOn}) => {
     }
   };
   return (
-    <div className={isOn?"c1":"cc1"}>
+    <div className="page contact">
       <div className="c2">
-        <div className="c3">
-           <h2> Contact me</h2>
+        <div className="c3 a-left">
+           <h2 className="page-title"> Contact me</h2>
            <p><MdEmail/>sssainath12@gmail.com</p>
            <p><BiPhone/>+91 9573563580</p>
            <p><CiLocationOn/>Panjagutta,hyderabad </p>
            <p><LiaLinkedin/>LinkedIN</p>
            <p><DiGithub/>GitHub</p>
-           <button className={isOn?"c5":"c55"}><a href={resume} download="resume">Download cv</a></button>
+           <button className="btn grow"><a href={resume} download="resume">Download cv</a></button>
         </div>
-        <div className="c4">
+        <div className="c4 a-right" style={{"--d":"0.15s"}}>
         <form action="" onSubmit={onSubmit}>
         <div className="c6">
            <div className="cc"><h2>Get in Touch</h2></div>
-          <input type="text" name="name" placeholder='Your name'/>
-          <input type="text" name="email" placeholder='Your Email' />
-          <textarea name="message" id="" placeholder='your message'></textarea>
-          <button className={isOn?"c7":"c77"} type='submit'> submit</button>
+          <input type="text" name="name" placeholder='Your name' className='a-up' style={{"--d":"0.3s"}}/>
+          <input type="text" name="email" placeholder='Your Email' className='a-up' style={{"--d":"0.4s"}} />
+          <textarea name="message" id="" placeholder='your message' className='a-up' style={{"--d":"0.5s"}}></textarea>
+          <button className="btn a-up grow" style={{"--d":"0.6s"}} type='submit'> submit</button>
           <div className='c12'><p className='c13'>{result}</p></div>
          </div>
         </form>

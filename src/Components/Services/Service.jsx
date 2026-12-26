@@ -8,13 +8,13 @@ import pic4 from "./../../assets/bannerpic1.jpg";
 import pic5 from "./../../assets/bannerpic2.jpg";
 import pic6 from "./../../assets/p6.jpg";
 
-const Service = ({ isOn }) => {
+const Service = () => {
   return (
-    <div className={isOn ? "s1" : "ss1"}>
+    <div className="page projects">
       <div className="s2">
-        <h2> projects</h2>
+        <h2 className="page-title a-up"> projects</h2>
         <div className="s4">
-          <div className="s5">
+          <div className="s5 a-zoom lift zoom-img" style={{ "--d": "0.15s" }}>
             <img src={pic5} alt="" />
             <div className="s6">
               <h3>web E-commerce application</h3>
@@ -23,7 +23,7 @@ const Service = ({ isOn }) => {
               </a>
             </div>
           </div>
-          <div className="s5">
+          <div className="s5 a-zoom lift zoom-img" style={{ "--d": "0.3s" }}>
             <img src={pic4} alt="" />
             <div className="s6">
               <h3>Mobile developement</h3>
@@ -34,7 +34,7 @@ const Service = ({ isOn }) => {
               <a href="">here</a>
             </div>
           </div>
-          <div className="s5">
+          <div className="s5 a-zoom lift zoom-img" style={{ "--d": "0.45s" }}>
             <img src={pic3} alt="" />
             <div className="s6">
               <h3>food web application</h3>
