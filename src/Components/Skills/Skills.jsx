@@ -32,6 +32,7 @@ const Skills = ({ isOn, setOn }) => {
           </div>
           <div className="b6 tags a-up lift" style={{ "--d": "0.5s" }}>
             <h3 className='ss'>Skills</h3>
+            <p>Gen AI development</p>
             <p>web developement</p>
             <p>Data analysis</p>
             <p>Mobile App Developement</p>

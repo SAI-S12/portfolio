@@ -1,0 +1,280 @@
+.detail {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+.back {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--muted);
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+  transition: color 0.25s ease, border-color 0.25s ease;
+}
+.back:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+/* title row */
+/* title, summary and the button stacked, so long titles get the full width */
+.detail-head {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+}
+.detail-type {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent-2);
+  margin-bottom: 10px;
+}
+.detail-head h1 {
+  font-size: 44px;
+  font-weight: 800;
+  line-height: 1.15;
+}
+.detail-summary {
+  margin-top: 14px;
+  max-width: 680px;
+  font-size: 17px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.detail-head .btn {
+  flex-shrink: 0;
+}
+
+/* screenshot inside a browser window */
+.frame {
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+  box-shadow: var(--shadow);
+}
+.frame-bar {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 12px 16px;
+  background-color: var(--surface-2);
+  border-bottom: 1px solid var(--border);
+}
+.dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background-color: #ff5f57;
+}
+.dot:nth-child(2) {
+  background-color: #febc2e;
+}
+.dot:nth-child(3) {
+  background-color: #28c840;
+}
+.frame-url {
+  margin-left: 12px;
+  flex: 1;
+  max-width: 360px;
+  font-size: 13px;
+  color: var(--muted);
+  padding: 5px 14px;
+  border-radius: 999px;
+  background-color: var(--surface);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.frame img {
+  display: block;
+  width: 100%;
+}
+
+/* overview + side card */
+.detail-body {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 30px;
+  align-items: start;
+}
+.detail-main h2,
+.gallery-title {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+.detail-main h2:not(:first-child) {
+  margin-top: 34px;
+}
+.detail-main p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+.features {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+}
+.features li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  font-size: 15px;
+  line-height: 1.5;
+  border-radius: 14px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+}
+.features svg {
+  flex-shrink: 0;
+  font-size: 20px;
+  color: var(--accent);
+}
+
+.detail-side {
+  position: sticky;
+  top: 20px;
+  padding: 26px;
+  border-radius: var(--radius);
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+.side-block h3 {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+.side-block p {
+  font-size: 16px;
+  font-weight: 500;
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.chips span {
+  font-size: 13px;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 999px;
+  color: #fff;
+  background: var(--gradient);
+}
+.chips.muted span {
+  color: var(--text);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+}
+.side-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--accent);
+  word-break: break-all;
+}
+
+/* more screenshots */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 26px;
+  margin-top: -20px;
+}
+.gallery figcaption {
+  margin-top: 12px;
+  font-size: 14px;
+  color: var(--muted);
+  text-align: center;
+}
+
+/* next project card */
+.next {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 16px;
+  border-radius: var(--radius);
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+.next img {
+  width: 150px;
+  height: 90px;
+  object-fit: cover;
+  object-position: left top;
+  border-radius: 12px;
+}
+.next span {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent-2);
+}
+.next h3 {
+  margin-top: 4px;
+  font-size: 20px;
+  font-weight: 600;
+}
+.next-arrow {
+  margin-left: auto;
+  font-size: 30px;
+  color: var(--accent);
+  transition: transform 0.25s ease;
+}
+.next:hover .next-arrow {
+  transform: translateX(6px);
+}
+
+@media (max-width: 1000px) {
+  .detail-body {
+    grid-template-columns: 1fr;
+  }
+  .detail-side {
+    position: static;
+  }
+}
+@media (max-width: 768px) {
+  .detail {
+    gap: 26px;
+  }
+  .detail-head h1 {
+    font-size: 30px;
+  }
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+  .next img {
+    width: 90px;
+    height: 60px;
+  }
+  .next h3 {
+    font-size: 16px;
+  }
+}

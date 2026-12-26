@@ -1,22 +1,41 @@
-import React from "react";
+import { useEffect, useState } from "react";
 import "./Main.css";
 import logo from "./../../assets/image2-removebg.png";
 import logo1 from "./../../assets/image2.jpg";
 import resume from "../../assets/sairesume12.pdf";
 import { BsGithub, BsLinkedin, BsYoutube } from "react-icons/bs";
 
+// the big title rotates through these, one every 2.6 seconds
+const roles = ["Gen AI Developer", "Web Developer", "Mobile Developer"];
+
 const Main = ({ isOn }) => {
+  const [roleIndex, setRoleIndex] = useState(0);
+
+  useEffect(() => {
+    // people who turn off motion in their settings just see the first title
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const timer = setInterval(() => setRoleIndex((i) => (i + 1) % roles.length), 2600);
+    return () => clearInterval(timer); // stop the timer when leaving the page
+  }, []);
+
   return (
     <div className="page home">
       <div className="home-text">
         <h1 className="home-hello a-up" style={{ "--d": "0.1s" }}>Hello I'm Sai</h1>
-        <h1 className="home-role a-up" style={{ "--d": "0.2s" }} contentEditable="true">
-          Web/Mobile Developer
+        <h1
+          className="home-role a-up"
+          style={{ "--d": "0.2s" }}
+          aria-label="Gen AI, Web and Mobile Developer"
+        >
+          {/* key makes React redraw the word, which replays its slide-in animation */}
+          <span key={roleIndex} className="role-word" aria-hidden="true">
+            {roles[roleIndex]}
+          </span>
         </h1>
         <p className="home-intro a-up" style={{ "--d": "0.3s" }}>
-          seamlessly blending the world of code and creativity as web
-          developer and UI/UX designer , creating captivationg digital
-          experience
+          I build AI-powered apps, websites and mobile apps, seamlessly
+          blending code and creativity as a developer and UI/UX designer to
+          create captivating digital experiences.
         </p>
         <div className="home-actions">
           <button className="btn a-up grow" style={{ "--d": "0.45s" }}>

@@ -1,6 +1,12 @@
+.services-intro {
+  margin: -12px 0 36px;
+  font-size: 17px;
+  color: var(--muted);
+}
+
 .t3 {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 26px;
 }
 .t4 {
@@ -11,7 +17,7 @@
   border: 1px solid var(--border);
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 16px;
   overflow: hidden;
 }
 /* coloured line that grows across the top on hover */
@@ -28,6 +34,18 @@
 .t4:hover::before {
   width: 100%;
 }
+/* big faint number in the corner */
+.t4-num {
+  position: absolute;
+  top: 18px;
+  right: 24px;
+  font-size: 46px;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--text);
+  opacity: 0.07;
+}
+
 .t8 {
   width: 56px;
   height: 56px;
@@ -40,35 +58,104 @@
 .t4 h3 {
   font-size: 22px;
   font-weight: 600;
-  text-transform: capitalize;
 }
 .t4 p {
-  flex: 1;
   font-size: 15px;
   line-height: 1.7;
   color: var(--muted);
 }
-.t4 p::first-letter {
-  text-transform: uppercase;
+
+/* what's included */
+.t4-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
 }
-.t4 a {
+.t4-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+}
+.t4-list svg {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  padding: 3px;
+  border-radius: 50%;
+  color: var(--accent);
+  background-color: rgba(124, 92, 255, 0.14);
+}
+
+.t4-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.t4-tools span {
+  font-size: 13px;
+  font-weight: 500;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background-color: var(--surface-2);
+  border: 1px solid var(--border);
+}
+
+/* link at the bottom of each card */
+.t4-link {
+  margin-top: auto;
+  padding-top: 6px;
+  align-self: flex-start;
   display: inline-flex;
   align-items: center;
   gap: 6px;
   font-weight: 600;
-  text-transform: capitalize;
   color: var(--accent);
-  cursor: pointer;
 }
-.t4 a svg {
+.t4-link svg {
+  font-size: 20px;
   transition: transform 0.25s ease;
 }
-.t4:hover a svg {
+.t4:hover .t4-link svg {
   transform: translateX(5px);
+}
+
+/* banner under the cards */
+.services-cta {
+  margin-top: 36px;
+  padding: 32px 36px;
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  background:
+    linear-gradient(135deg, rgba(124, 92, 255, 0.16), rgba(34, 211, 238, 0.1)),
+    var(--surface);
+  border: 1px solid var(--border);
+}
+.services-cta h3 {
+  font-size: 24px;
+  font-weight: 700;
+}
+.services-cta p {
+  margin-top: 6px;
+  color: var(--muted);
+}
+.services-cta .btn {
+  flex-shrink: 0;
 }
 
 @media (max-width: 768px) {
   .t3 {
     grid-template-columns: 1fr;
+  }
+  .services-cta {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 24px;
   }
 }
