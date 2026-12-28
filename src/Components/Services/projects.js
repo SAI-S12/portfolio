@@ -46,7 +46,7 @@ const projects = [
     slug: "jai-bhavani",
     title: "Jai Bhavani Housekeeping Works",
     type: "Company website",
-    link: "https://jaibhavaniwebsite.netlify.app/",
+    link: "https://jaibhavani-facility-services.netlify.app/",
     cover: jaiBhavani,
     summary:
       "A website for a housekeeping and facility management company in Hyderabad, showing its services, staff, machinery and materials, with a quote request form. Built with React and Vite.",
